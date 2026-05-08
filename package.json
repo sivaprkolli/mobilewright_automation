@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@mobilewright/driver-mobilecli": "^0.0.28",
+    "@mobilewright/test": "^0.0.22",
+    "@types/node": "latest",
+    "mobilewright": "^0.0.22"
+  }
+}
